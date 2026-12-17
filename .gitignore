@@ -1,0 +1,11 @@
+stegosecure_env/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+assets/uploads/*
+assets/outputs/*
+database/*.db
+
+!assets/uploads/.gitkeep
+!assets/outputs/.gitkeep
